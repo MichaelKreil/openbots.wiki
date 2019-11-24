@@ -42,7 +42,30 @@ You can verify my results by using [code](https://github.com/MichaelKreil/openbo
 
 This team got totally different results. While Comprop/Oxford claims that **0.1%** of Twitter accounts using US elections related hashtags are automated, [South California/Indiana claims](https://firstmonday.org/article/view/7090/5653) that they even found **14.4%** bots!
 
+Their method uses machine learning (papers: [arXiv:1602.00975](https://arxiv.org/abs/1602.00975), [arXiv:1703.03107](https://arxiv.org/abs/1703.03107)).
 
+> To train our system we initially used a publicly available dataset consisting of 15K manually verified Twitter bots identified via a honeypot approach (Lee, Eoff, and Caver- lee 2011) and 16K verified human accounts.
+
+Interestingly, their training data set of "verified Twitter bots" comes from a research team that does not call them bots, but "[Content Polluters](https://pdfs.semanticscholar.org/b433/9952a73914dc7eacf3b8e4c78ce9a5aa9502.pdf)".
+
+So South California/Indiana may not have trained a system to detect social bots, but spam accounts. That is a distinction that is very important to be made!
+
+You can test the social bot detection yourself: [botometer.iuni.iu.edu](https://botometer.iuni.iu.edu)
+
+When I tested the system in April 2018, about half of US Congress members on Twitter were classified as bots:
+
+https://data.info.graphics/blog/2018/12/21/social-bot-research-is-flawed/
+
+raw data/excel
+
+Twitter thread: https://twitter.com/MichaelKreil/status/1125025823868760065
+
+Used by many other scientists
+
+Tobias R. Keller, Ulrike Klinger
+https://doi.org/10.1080/10584609.2018.1526238
+
+Link to my reverse engineering tool
 
 # Berkeley/Swansea
 
@@ -51,7 +74,12 @@ See [blog post of Mike Hearn](https://blog.plan99.net/did-russian-bots-impact-br
 > It is the most irresponsible abuse of maths I’ve seen for a long time.
 
 # Other groups
+
+https://twitter.com/SashaTalavera/status/1193963253438844928
+https://twitter.com/amelia_rh/status/1184257476348260352?
+
 # Counter-Research
+
 # Legislative Initiatives
 
 # More Links
@@ -60,3 +88,11 @@ You can [**download the slides**](https://github.com/MichaelKreil/openbots/tree/
 * twitter scraper
 * account layouting
 
+# Results
+
+Social Bot research is a total disaster!
+
+The whole theory of "Social Bots influenced elections" can be fully explained by the failure of these research groups.
+
+All their papers have to be reviewed again and have to be revoked if necessary.
+This includes all other research from all other groups, using their methods.
