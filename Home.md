@@ -23,7 +23,7 @@ Their central criterion for social bots is:
 
 > We define a high level of automation as accounts that post at least 50 times a day using one of these election-related hashtags…
 
-This criterion is a pure assertion that has never been scientifically tested. If you use the criterion on the archived [2016 United States Presidential Election Tweet](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/PDI7IN), you will not get to the high numbers claimed in the papers.
+This criterion is a pure assertion that has never been scientifically tested. 50 tweets per day is nothing that makes automation necessary. There are a lot of accounts that tweet more than 50 tweets per day, including journalist [Glenn Greenwald](https://twitter.com/ggreenwald) (50.2 tweets/day), author [Cory Doctorow](https://twitter.com/doctorow) (142.2 tweets/day) or member of the german parliament [Johannes Kahrs](https://twitter.com/kahrs) (up to 300 tweets/day).
 
 ## Falsifying the method
 
@@ -39,10 +39,16 @@ On [page 3](http://blogs.oii.ox.ac.uk/politicalbots/wp-content/uploads/sites/89/
 You can verify my results by using [code](https://github.com/MichaelKreil/openbots/tree/master/code/comprop_oxford) and [data](https://github.com/MichaelKreil/openbots/tree/master/code/comprop_oxford) in this [GitHub repository](https://github.com/MichaelKreil/openbots).
 
 # South California/Indiana
+
+This team got totally different results. While Comprop/Oxford claims that **0.1%** of Twitter accounts using US elections related hashtags are automated, [South California/Indiana claims](https://firstmonday.org/article/view/7090/5653) that they even found **14.4%** bots!
+
+
+
 # Berkeley/Swansea
-Remark: South California/Indiana estimates [14.4% bots during us election](https://firstmonday.org/article/view/7090/5653) so 
-1.45% 0.11%
-more than 100 times bots than oxford
+
+See [blog post of Mike Hearn](https://blog.plan99.net/did-russian-bots-impact-brexit-ad66f08c014a):
+
+> It is the most irresponsible abuse of maths I’ve seen for a long time.
 
 # Other groups
 # Counter-Research
